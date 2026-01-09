@@ -1,0 +1,20 @@
+{
+  "click_cooldown_sec": 2.0,
+  "free_cooldown_sec": 60,
+  "star_price": 1,
+  "default_brew_seconds": 8,
+
+  "draft_ttl_sec": 600,
+  "draft_cleanup_interval_sec": 60,
+
+  "drinks": [
+    { "title": "Эспрессо",  "code": "espresso",  "brew_seconds": 20 },
+    { "title": "Американо", "code": "americano", "brew_seconds": 20 },
+    { "title": "Капучино",  "code": "cappuccino", "brew_seconds": 35 },
+    { "title": "Латте",     "code": "latte",     "brew_seconds": 40 },
+    { "title": "Раф",       "code": "raf",       "brew_seconds": 50 },
+    { "title": "Какао",     "code": "cocoa",     "brew_seconds": 45 },
+    { "title": "Чай",       "code": "tea",       "brew_seconds": 15 },
+    { "title": "Вода",       "code": "voda",       "brew_seconds": 5 }
+  ]
+}
